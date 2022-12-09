@@ -1,0 +1,4 @@
+- source: project
+  netlify:
+    - id: 66eff140-384d-4600-894f-39075c848f99
+      url: 'https://spontaneous-cupcake-805bbd.netlify.app'

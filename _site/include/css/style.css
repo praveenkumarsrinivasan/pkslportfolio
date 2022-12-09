@@ -13,3 +13,7 @@ html, body {
 .navbar-title {
   color: #411361;
 }
+
+.figure-img, .thumnail-image {
+  border-radius: 0.25rem !important;
+}

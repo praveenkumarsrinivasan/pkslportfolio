@@ -1,6 +1,6 @@
 ---
 title: "PKSL"
-image: profile.jpg
+image: include/images/profile/profile.jpg
 about:
   template: trestles
   links:

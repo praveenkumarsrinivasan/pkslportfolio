@@ -13,4 +13,5 @@ lightbox: auto
 
 Welcome to my photographic blog.
 
-![](image.jpg)
+![](../../include/images/welcome/image.jpg)
+
