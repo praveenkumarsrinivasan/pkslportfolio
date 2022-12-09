@@ -9,7 +9,7 @@ filters:
 lightbox: auto
 ---
 
-:::{.column-body}
+::: {.column-body-outset}
 
 ![](include/images/hero/PKS_20200902_GFX 50R_0345_JPEG sRGB 2048 1.jpg){group="home"}
 
