@@ -1,0 +1,55 @@
+---
+title: "Sunset Walk"
+author: "PKSL"
+date: "2022-12-10"
+categories: [landscape, sunset]
+filters:
+   - lightbox
+lightbox: auto
+---
+
+
+--------
+
+Camera: Fujifilm GFX 50R
+
+::: {.column-body-outset}
+
+![](../../include/images/sunset-walk/PKS_20200404_GFX 50R_0001_JPEG sRGB 2048.jpg){group="sunset-adventure"}
+
+![](../../include/images/sunset-walk/PKS_20200404_GFX 50R_0002_JPEG sRGB 2048.jpg){group="sunset-adventure"}
+
+![](../../include/images/sunset-walk/PKS_20200404_GFX 50R_0007_JPEG sRGB 2048.jpg){group="sunset-adventure"}
+
+![](../../include/images/sunset-walk/PKS_20200404_GFX 50R_0009_JPEG sRGB 2048.jpg){group="sunset-adventure"}
+
+![](../../include/images/sunset-walk/PKS_20200404_GFX 50R_0011_JPEG sRGB 2048.jpg){group="sunset-adventure"}
+
+![](../../include/images/sunset-walk/PKS_20200404_GFX 50R_0012_JPEG sRGB 2048.jpg){group="sunset-adventure"}
+
+![](../../include/images/sunset-walk/PKS_20200410_GFX 50R_0057_JPEG sRGB 2048.jpg){group="sunset-adventure"}
+
+![](../../include/images/sunset-walk/PKS_20200410_GFX 50R_0058_JPEG sRGB 2048.jpg){group="sunset-adventure"}
+
+![](../../include/images/sunset-walk/PKS_20200418_GFX 50R_0074_JPEG sRGB 2048.jpg){group="sunset-adventure"}
+
+![](../../include/images/sunset-walk/PKS_20200418_GFX 50R_0075_JPEG sRGB 2048.jpg){group="sunset-adventure"}
+
+![](../../include/images/sunset-walk/PKS_20200418_GFX 50R_0078_JPEG sRGB 2048.jpg){group="sunset-adventure"}
+
+![](../../include/images/sunset-walk/PKS_20200418_GFX 50R_0080_JPEG sRGB 2048.jpg){group="sunset-adventure"}
+
+![](../../include/images/sunset-walk/PKS_20200418_GFX 50R_0081_JPEG sRGB 2048.jpg){group="sunset-adventure"}
+
+![](../../include/images/sunset-walk/PKS_20200418_GFX 50R_0082_JPEG sRGB 2048.jpg){group="sunset-adventure"}
+
+![](../../include/images/sunset-walk/PKS_20200418_GFX 50R_0087_JPEG sRGB 2048.jpg){group="sunset-adventure"}
+
+![](../../include/images/sunset-walk/PKS_20200418_GFX 50R_0089_JPEG sRGB 2048.jpg){group="sunset-adventure"}
+
+![](../../include/images/sunset-walk/PKS_20200418_GFX 50R_0090_JPEG sRGB 2048.jpg){group="sunset-adventure"}
+
+![](../../include/images/sunset-walk/PKS_20200418_GFX 50R_0093_JPEG sRGB 2048.jpg){group="sunset-adventure"}
+
+:::
+
