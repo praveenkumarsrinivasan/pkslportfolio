@@ -1,0 +1,41 @@
+---
+title: "New Plymouth Trip"
+author: "PKSL"
+date: "2022-12-11"
+categories: [travel, landscape, long exposure]
+filters:
+   - lightbox
+lightbox: auto
+---
+
+
+::: {.column-body-outset}
+
+--------
+
+Camera: Fujifilm X-T2, Ricoh GR III
+
+![](../../include/images/newplymouth-trip/PKS_20191229_X-T2_0448_JPEG sRGB 2048.jpg){group="newplymouth-trip"}
+
+![](../../include/images/newplymouth-trip/PKS_20191229_X-T2_0451_JPEG sRGB 2048.jpg){group="newplymouth-trip"}
+
+![](../../include/images/newplymouth-trip/PKS_20191229_X-T2_0521_JPEG sRGB 2048.jpg){group="newplymouth-trip"}
+
+![](../../include/images/newplymouth-trip/PKS_20191229_X-T2_0529_JPEG sRGB 2048.jpg){group="newplymouth-trip"}
+
+![](../../include/images/newplymouth-trip/PKS_20191229_X-T2_0531_JPEG sRGB 2048.jpg){group="newplymouth-trip"}
+
+![](../../include/images/newplymouth-trip/PKS_20191229_X-T2_0593_JPEG sRGB 2048.jpg){group="newplymouth-trip"}
+
+![](../../include/images/newplymouth-trip/PKS_20191229_X-T2_0615_JPEG sRGB 2048.jpg){group="newplymouth-trip"}
+
+![](../../include/images/newplymouth-trip/PKS_20191229_X-T2_0602_JPEG sRGB 2048.jpg){group="newplymouth-trip"}
+
+![](../../include/images/newplymouth-trip/PKS_20191231_X-T2_0169_JPEG sRGB 2048.jpg){group="newplymouth-trip"}
+
+![](../../include/images/newplymouth-trip/PKS_20200102_RICOH GR III_0421_JPEG sRGB 2048.jpg){group="newplymouth-trip"}
+
+![](../../include/images/newplymouth-trip/PKS_20200102_RICOH GR III_0422_JPEG sRGB 2048.jpg){group="newplymouth-trip"}
+
+
+:::
