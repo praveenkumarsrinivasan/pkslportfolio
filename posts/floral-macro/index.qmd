@@ -8,12 +8,12 @@ filters:
 lightbox: auto
 ---
 
+::: {.column-body-outset}
 
 --------
 
 Camera: Fujifilm X-T2
 
-::: {.column-body-outset}
 
 ::: {layout="[[45,-1,45], [45,-1,45], [45, -1, 45]]"}
 

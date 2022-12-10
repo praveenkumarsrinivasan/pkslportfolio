@@ -8,12 +8,11 @@ filters:
 lightbox: auto
 ---
 
+::: {.column-body-outset}
 
 --------
 
 Camera: Fujifilm GFX 50R
-
-::: {.column-body-outset}
 
 ![](../../include/images/sunset-walk/PKS_20200404_GFX 50R_0001_JPEG sRGB 2048.jpg){group="sunset-adventure"}
 

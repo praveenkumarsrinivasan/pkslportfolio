@@ -9,11 +9,11 @@ lightbox: auto
 ---
 
 
+::: {.column-body-outset}
+
 --------
 
 Welcome to my photographic blog.
-
-::: {.column-body-outset}
 
 ![](../../include/images/welcome/image.jpg)
 
